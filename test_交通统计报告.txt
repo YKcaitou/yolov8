@@ -1,0 +1,15 @@
+Vehicle_ID,Speed_kmh,Timestamp,Method,Perspective_Corrected
+
+
+=== TRAFFIC ANALYSIS SUMMARY ===
+Road Type: unknown
+Perspective Correction: No
+Primary Flow Direction: upward
+Direction Confidence: 85.0%
+Direction Locked: True
+Total Vehicles: 0
+
+Congestion Stats:
+  Peak Index: 50.9%
+  Peak Queue: 5
+  Max Duration: 0s
